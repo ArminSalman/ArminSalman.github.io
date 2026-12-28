@@ -1,76 +1,119 @@
 <!doctype html>
 <html lang="tr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Armin Salman — gömülü sistemler, yapay zekâ, mobil uygulamalar ve bilgisayar mimarisi. Projeler ve staj deneyimleri."><meta name="theme-color" content="#111310"><title>Armin Salman — Portfolyo</title>
-<style>
-:root{color-scheme:dark;--bg:#111310;--fg:#eeeee6;--muted:#a4a79b;--line:#32362c;--accent:#d2ef8d}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:7px}.wrap{max-width:1240px;margin:auto;padding:0 6%}header{border-bottom:1px solid var(--line)}nav{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-size:22px;font-weight:bold;letter-spacing:-1px}.logo span{color:var(--accent)}.links{display:flex;gap:30px;font-size:13px}.links a:hover{color:var(--accent)}.eyebrow{font:12px monospace;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.hero{padding:96px 0 65px;position:relative}.hero-top{display:flex;align-items:center;gap:10px}.dot{height:7px;width:7px;border-radius:100%;background:var(--accent)}h1{font-size:clamp(76px,12vw,158px);line-height:.91;letter-spacing:-.075em;margin:45px 0 35px;font-weight:500}h1 span{color:var(--accent)}.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}.intro{max-width:440px;color:var(--muted);line-height:1.7;font-size:17px;margin:0}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:48px;border:1px solid var(--accent);background:var(--accent);color:#17200c;padding:17px 22px;font-size:13px;font-weight:bold}.button:hover{background:#e2ffab}.strip{border-block:1px solid var(--line);display:flex;gap:25px;justify-content:space-between;padding:22px 0;margin-top:65px;font:12px monospace;color:var(--muted)}.strip b{color:var(--fg);font-weight:400}section{padding:75px 0}.section-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px;gap:20px}h2{font-size:35px;font-weight:400;letter-spacing:-1.5px;margin:0}.small-link{font:12px monospace;color:var(--muted)}.small-link:hover{color:var(--accent)}.projects{display:grid;grid-template-columns:1fr 1fr;gap:24px}.project{border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .2s}.project:hover{border-color:var(--accent)}.art{height:240px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#1c2218;position:relative}.pipeline{display:flex;gap:9px;transform:rotate(-12deg)}.pipeline i{font:12px monospace;font-style:normal;border:1px solid #708551;background:#26351c;color:#d2ef8d;padding:22px 14px;box-shadow:6px 6px 0 #111a0c}.art:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#11131022,transparent);pointer-events:none}.decision{background:#25211d}.decision-symbol{font-size:135px;line-height:1;color:#d7b99a;letter-spacing:-25px;transform:rotate(-12deg);padding-right:25px}.project-info{padding:26px}.project-title{display:flex;justify-content:space-between;gap:10px;align-items:center}h3{font-size:23px;font-weight:400;letter-spacing:-.5px;margin:0}.arrow{color:var(--accent);font-size:23px}.project p{font-size:14px;color:var(--muted);line-height:1.7;min-height:48px;margin:16px 0 23px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font:11px monospace;border:1px solid var(--line);padding:7px 10px;color:#c3c7b9}.extra{display:flex;justify-content:space-between;align-items:center;gap:20px;border-block:1px solid var(--line);padding:23px 0;margin-top:24px}.extra p{color:var(--muted);font-size:13px;margin:7px 0 0}.about{display:grid;grid-template-columns:1fr 2fr;gap:40px;border-top:1px solid var(--line)}.about-copy{max-width:650px}.about-copy>p{font-size:25px;line-height:1.5;letter-spacing:-.6px;margin:0 0 32px}.about-copy>p span{color:var(--muted)}.contact{border-top:1px solid var(--line);padding-bottom:90px}.contact h2{font-size:clamp(42px,6vw,75px);letter-spacing:-3px;max-width:700px;margin:25px 0 32px}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:25px}.contact p{color:var(--muted);font-size:15px;line-height:1.7;max-width:390px}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font:11px monospace}footer .wrap{display:flex;justify-content:space-between;gap:20px}.skip{position:absolute;top:-100px}.skip:focus{top:10px;left:10px;background:var(--accent);color:#111;padding:10px;z-index:5}@media(max-width:680px){.wrap{padding:0 7%}nav{min-height:75px}.links{gap:16px;font-size:12px}.links a:last-child{display:none}.hero{padding-top:65px}h1{margin:38px 0 28px}.hero-bottom,.contact-row{align-items:start;flex-direction:column}.intro{font-size:16px}.strip{flex-wrap:wrap;gap:16px;margin-top:40px;font-size:10px}.strip span:last-child{display:none}section{padding:50px 0}.projects{grid-template-columns:1fr}.art{height:220px}.section-head{align-items:start}h2{font-size:29px}.small-link{font-size:10px}.about{grid-template-columns:1fr;gap:28px}.about-copy>p{font-size:23px}.contact h2{letter-spacing:-2px}.extra{align-items:start}footer .wrap{font-size:10px}.pipeline{gap:6px}.pipeline i{padding:20px 12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.strip{flex-wrap:wrap}.strip span:last-child{display:inline}.experience{border-top:1px solid var(--line)}.experience-item{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:32px 0;border-top:1px solid var(--line)}.experience-date{font:12px/1.9 monospace;color:var(--fg)}.experience-date span{color:var(--muted)}.experience-item h3{margin:12px 0}.experience-item p{font-size:14px;line-height:1.7;color:var(--muted);max-width:580px;margin:0 0 20px}@media(max-width:680px){.links{gap:12px}.experience-item{grid-template-columns:1fr;gap:20px}.strip{display:grid;grid-template-columns:1fr 1fr;gap:20px 12px}.experience-item h3{font-size:22px}}
-.extra p{max-width:720px;line-height:1.7}.extra[aria-labelledby] > div{min-width:0}
-.extra[aria-labelledby] .tags{margin-top:12px}
-.extra[aria-labelledby]>.small-link{white-space:nowrap}@media(max-width:680px){.extra[aria-labelledby]{flex-direction:column;gap:16px}}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}.cv-button{background:transparent;color:var(--accent)}.cv-button:hover{background:#20291a}.hero-actions .button{gap:24px}@media(max-width:680px){.hero-actions{justify-content:flex-start}}
-.language-picker{margin-left:8px}.language-picker select{font:12px Arial,sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--line);padding:10px 12px;border-radius:0;cursor:pointer}.language-picker select:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}nav .links{margin-left:auto}@media(max-width:680px){nav{flex-wrap:wrap;gap:12px;padding-top:18px!important;padding-bottom:18px!important}nav .logo{margin-right:auto}nav .links{order:3;flex-basis:100%;justify-content:space-between;margin-left:0}.links a:last-child{display:inline}.language-picker{margin-left:0}}
-.language-picker{display:flex;align-items:center;gap:8px;font:13px monospace;color:var(--muted)}.language-picker button{appearance:none;background:none;border:0;color:var(--muted);font:inherit;padding:8px 2px;cursor:pointer}.language-picker button[aria-pressed="true"],.language-picker button:hover{color:var(--accent)}.language-picker button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-</style></head>
-<body><a class="skip" href="#main">İçeriğe geç</a><header><nav class="wrap" aria-label="Ana menü"><a class="logo" href="#" aria-label="Armin Salman ana sayfa">as</a><div class="links"><a href="#projeler">Projeler</a><a href="#deneyim">Deneyim</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim ↗</a></div><div class="language-picker" role="group" aria-label="Language / Dil"><button type="button" data-language="tr" lang="tr" aria-label="Türkçe" aria-pressed="true">tr</button><span aria-hidden="true">|</span><button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">en</button></div></nav></header>
-<main id="main" class="wrap"><section class="hero" aria-labelledby="title"><div class="hero-top eyebrow"><span class="dot"></span>Kişisel portfolyo / ArminSalman</div><h1 id="title">Armin<br><span>Salman</span></h1><div class="hero-bottom"><p class="intro">Fikirden uygulamaya, yazılımın her katmanını keşfediyorum. Gömülü sistemler, yapay zekâ, mobil uygulamalar ve bilgisayar mimarisi ilgi alanlarım arasında.</p><div class="hero-actions"><a class="button" href="#projeler">Projeleri keşfet <span aria-hidden="true">↘</span></a><a class="button cv-button" href="https://drive.google.com/file/d/1SA4omS_SDMcr2mYCW48Jljn0-pXTlL_h/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="CV’yi görüntüle (İngilizce PDF, yeni sekmede)">CV’yi görüntüle <span aria-hidden="true">↗</span></a></div></div><div class="strip"><span><b>01</b> &nbsp; MOBİL UYGULAMALAR</span><span><b>02</b> &nbsp; BİLGİSAYAR MİMARİSİ</span><span><b>03</b> &nbsp; GÖMÜLÜ SİSTEMLER</span><span><b>04</b> &nbsp; YAPAY ZEKÂ</span></div></section>
-<section id="projeler"><div class="section-head"><h2>Seçili projeler</h2><a class="small-link" href="https://github.com/ArminSalman?tab=repositories">Tüm depolar ↗</a></div><div class="projects"><a class="project" href="https://github.com/ArminSalman/risc-v-simulation" aria-label="RISC-V Pipeline Simulator GitHub deposu"><div class="art" aria-hidden="true"><div class="pipeline"><i>IF</i><i>ID</i><i>EX</i><i>MEM</i><i>WB</i></div></div><div class="project-info"><div class="project-title"><h3>RISC-V Simulator</h3><span class="arrow">↗</span></div><p>Beş aşamalı işlemci hattını döngü bazında simüle eden; hazard detection ve data forwarding içeren Python projesi.</p><div class="tags"><span>Python</span><span>RISC-V</span><span>Simulation</span></div></div></a><a class="project" href="https://github.com/ArminSalman/deMate" aria-label="deMate GitHub deposu"><div class="art decision" aria-hidden="true"><div class="decision-symbol">↙↗</div></div><div class="project-info"><div class="project-title"><h3>deMate</h3><span class="arrow">↗</span></div><p>Karar verme sürecine yardımcı olmak için geliştirilen bir mobil uygulama.</p><div class="tags"><span>Flutter</span><span>Mobil uygulama</span></div></div></a></div>
-<article class="extra" aria-labelledby="dekas-title">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Armin Salman — Gömülü sistemler, bilgisayar mimarisi, yapay zekâ ve mobil uygulama projeleri.">
+  <title>Armin Salman — Portfolyo</title>
+  <link rel="icon" href="as.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="language.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">İçeriğe geç</a>
+<aside>
+  <a href="#top" aria-label="Armin Salman ana sayfa"><img src="as.svg" width="90" height="52" alt=""></a>
   <div>
-    <h3 id="dekas-title">Dekas — Restoran ve kafe yönetim sistemi</h3>
-    <p>Müşteriler masadaki QR kodu okutarak sipariş verir veya garson çağırır. Windows uygulaması siparişleri mutfağa iletir ve masalara garson atar. Garsonlar Android uygulamasında bildirim alır, siparişleri onaylar ve servisi takip eder.</p>
-    <div class="tags"><span>Next.js</span><span>Electron</span><span>React Native</span><span>Supabase</span></div>
+    <h1>Armin <br>Salman</h1>
+    <p>Bilgisayar Mühendisliği Öğrencisi</p>
+    <p>Abdullah Gül Üniversitesi</p>
   </div>
-  <a class="small-link" href="https://github.com/ArminSalman/dekas">Kaynak kodu ↗</a>
-</article>
-<article class="extra" aria-labelledby="predator-title">
-  <div>
-    <h3 id="predator-title">Predator — İki eksenli yüz takip sistemi</h3>
-    <p>Üç kişilik ekibimizle Raspberry Pi 5 ve OpenCV kullanarak yüzleri takip eden bir sistem geliştirdik. Arduino iki servo motoru kontrol ediyor. Tek yüzle yaptığımız 100 denemede yüzü görüntünün merkezine alma başarısı %91, ortalama gecikme 87 ms oldu.</p>
-    <div class="tags"><span>Raspberry Pi 5</span><span>OpenCV</span><span>Arduino Uno R4 WiFi</span><span>Flask</span></div>
+  <p class="bio">Gömülü sistemler, yapay zekâ ve mobil uygulamalar üzerine çalışıyorum.</p>
+  <div class="social">
+    <a href="https://github.com/ArminSalman"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6v-2.2c-3 .7-3.7-1.2-3.7-1.2-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.4 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10 10 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.1-5 5.4.4.3.7 1 .7 2v3.1c0 .4.2.7.8.6A11 11 0 0 0 12 1Z"/></svg>GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/armin-salman-753249251/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect width="22" height="22" x="1" y="1" rx="3" fill="white" stroke="none"/><text x="4" y="19" fill="#080ca8" stroke="none" font-size="19" font-weight="bold">in</text></svg>LinkedIn ↗</a>
+    <a class="cv" target="_blank" rel="noopener" aria-label="Türkçe CV (yeni sekmede)" href="https://drive.google.com/file/d/17zj2lNLUbGMbZVl0cHoPIpWTE-shJogS/view?usp=sharing"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 2h10l6 6v14H4zM14 2v6h6M8 12h8M8 16h8"/></svg>CV ↗</a>
   </div>
-</article>
-<article class="extra" aria-labelledby="capstone-title"><div><h3 id="capstone-title">Diversity Audit Lab</h3><p>Az adımlı difüzyon modellerinde görsel çeşitlilik kaybını ve değerlendirme metriklerinin bu kayba duyarlılığını araştıran capstone projesi. Yerel RTX 3070 Ti GPU’da altı deney ayarında 3.240 pilot görüntü üretildi ve deney planına göre doğrulandı. 300 istem ve 48.600 görüntülük ana deney planlandı; ana sonuçlar henüz tamamlanmadı.</p></div><a class="small-link" href="https://github.com/ArminSalman/diversity-audit-lab/blob/main/round2/README.md">Round 2 sonuçları ↗</a></article><a class="extra" href="https://github.com/ArminSalman/libook"><div><h3>libook</h3><p>Flutter ile geliştirilen mobil uygulama projesi.</p></div><span class="small-link">Kaynak kodu ↗</span></a></section>
-<section class="experience" id="deneyim" aria-labelledby="experience-title"><div class="section-head"><h2 id="experience-title">Deneyim</h2><a class="small-link" href="https://www.linkedin.com/in/armin-salman-753249251/">LinkedIn profilim ↗</a></div><article class="experience-item"><div class="experience-date">Haziran — Ağustos 2026<br><span>Ankara, Türkiye · Ofiste</span></div><div><div class="eyebrow">GİB Teknoloji</div><h3>Software Intern</h3><p>Yazılım geliştirme stajı.</p><div class="tags" aria-label="LinkedIn profilinde belirtilen yetenekler"><span>PHP</span><span>Kubernetes</span></div></div></article><article class="experience-item"><div class="experience-date">Haziran — Temmuz 2025<br><span>Ankara, Türkiye · Ofiste</span></div><div><div class="eyebrow">Büyütech</div><h3>Embedded Vision Software Intern</h3><p>Gömülü görüntü yazılımı alanında staj; görüntü işleme ve makine öğrenimi odaklı deneyim.</p><div class="tags"><span>Gömülü sistemler</span><span>Görüntü işleme</span><span>Makine öğrenimi</span></div></div></article></section>
-<section class="about" id="hakkimda"><div class="eyebrow">Biraz hakkımda / 03</div><div class="about-copy"><p>Merhaba, ben Armin.<br><span>Abdullah Gül Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim. Gömülü sistemler ve yapay zekâya ilgi duyuyor; mobil uygulamalardan bilgisayar mimarisine uzanan projelerle öğrenmeye devam ediyorum.</span></p><div class="tags" aria-label="Teknolojiler ve ilgi alanları"><span>Flutter</span><span>Python</span><span>Git & GitHub</span><span>Bilgisayar mimarisi</span><span>Gömülü sistemler</span><span>Yapay zekâ</span></div></div></section>
-<section class="contact" id="iletisim"><div class="eyebrow">Bağlantıda kalalım / 04</div><div class="contact-row"><div><h2>Bir sonraki fikir,<br>bir merakla başlar</h2><p>Projelerimin kaynak kodlarını incelemek ve yeni çalışmalarımı takip etmek için GitHub profilime göz atabilirsin.</p></div><a class="button" href="https://github.com/ArminSalman">GitHub’da buluşalım <span aria-hidden="true">↗</span></a></div></section></main><footer><div class="wrap"><span>© 2026 Armin Salman</span><a href="#">Başa dön ↑</a></div></footer>
-<script>
-(() => {
-  const translations = new Map([
-    ["Dekas — Restoran ve kafe yönetim sistemi","Dekas — Restaurant and café management system"],
-    ["Müşteriler masadaki QR kodu okutarak sipariş verir veya garson çağırır. Windows uygulaması siparişleri mutfağa iletir ve masalara garson atar. Garsonlar Android uygulamasında bildirim alır, siparişleri onaylar ve servisi takip eder.","Guests scan a QR code at their table to order or call a waiter. The Windows app sends orders to the kitchen and assigns waiters to tables. Waiters receive notifications, approve orders and track service in the Android app."],
-    ["Predator — İki eksenli yüz takip sistemi","Predator — Two-axis face tracking system"],
-    ["Üç kişilik ekibimizle Raspberry Pi 5 ve OpenCV kullanarak yüzleri takip eden bir sistem geliştirdik. Arduino iki servo motoru kontrol ediyor. Tek yüzle yaptığımız 100 denemede yüzü görüntünün merkezine alma başarısı %91, ortalama gecikme 87 ms oldu.","Our three-person team built a face tracking system using a Raspberry Pi 5 and OpenCV. An Arduino controls two servo motors. In 100 single-face trials, the system centered the face in 91% of cases with an average latency of 87 ms."],
-    ["İçeriğe geç","Skip to content"],["Ana menü","Main navigation"],["Armin Salman ana sayfa","Armin Salman home"],["Projeler","Projects"],["Deneyim","Experience"],["Hakkımda","About"],["İletişim ↗","Contact ↗"],["Kişisel portfolyo / ArminSalman","Personal portfolio / ArminSalman"],["Fikirden uygulamaya, yazılımın her katmanını keşfediyorum. Gömülü sistemler, yapay zekâ, mobil uygulamalar ve bilgisayar mimarisi ilgi alanlarım arasında.","From idea to implementation, I explore every layer of software. My interests include embedded systems, artificial intelligence, mobile applications, and computer architecture."],["Projeleri keşfet","Explore projects"],["CV’yi görüntüle","View CV"],["CV’yi görüntüle (İngilizce PDF, yeni sekmede)","View CV (English PDF, opens in a new tab)"],["MOBİL UYGULAMALAR","MOBILE APPLICATIONS"],["BİLGİSAYAR MİMARİSİ","COMPUTER ARCHITECTURE"],["GÖMÜLÜ SİSTEMLER","EMBEDDED SYSTEMS"],["YAPAY ZEKÂ","ARTIFICIAL INTELLIGENCE"],["Seçili projeler","Selected projects"],["Tüm depolar ↗","All repositories ↗"],["RISC-V Pipeline Simulator GitHub deposu","RISC-V Pipeline Simulator GitHub repository"],["deMate GitHub deposu","deMate GitHub repository"],["Beş aşamalı işlemci hattını döngü bazında simüle eden; hazard detection ve data forwarding içeren Python projesi.","A cycle-accurate five-stage processor pipeline simulator in Python, featuring hazard detection and data forwarding."],["Karar verme sürecine yardımcı olmak için geliştirilen bir mobil uygulama.","A mobile application developed to help people make decisions."],["Mobil uygulama","Mobile application"],["Az adımlı difüzyon modellerinde görsel çeşitlilik kaybını ve değerlendirme metriklerinin bu kayba duyarlılığını araştıran capstone projesi. Yerel RTX 3070 Ti GPU’da altı deney ayarında 3.240 pilot görüntü üretildi ve deney planına göre doğrulandı. 300 istem ve 48.600 görüntülük ana deney planlandı; ana sonuçlar henüz tamamlanmadı.","A capstone project investigating visual diversity loss in few-step diffusion models and the sensitivity of evaluation metrics. Across six experimental settings, 3,240 pilot images were generated on a local RTX 3070 Ti GPU and validated against the experiment plan. The main study is scoped to 300 prompts and 48,600 images; results are pending."],["Round 2 sonuçları ↗","Round 2 results ↗"],["Flutter ile geliştirilen mobil uygulama projesi.","A mobile application project built with Flutter."],["Kaynak kodu ↗","Source code ↗"],["LinkedIn profilim ↗","My LinkedIn profile ↗"],["Haziran — Ağustos 2026","June — August 2026"],["Haziran — Temmuz 2025","June — July 2025"],["Ankara, Türkiye · Ofiste","Ankara, Türkiye · On-site"],["Yazılım geliştirme stajı.","Software development internship."],["LinkedIn profilinde belirtilen yetenekler","Skills listed on LinkedIn"],["Gömülü görüntü yazılımı alanında staj; görüntü işleme ve makine öğrenimi odaklı deneyim.","An embedded vision software internship focused on image processing and machine learning."],["Gömülü sistemler","Embedded systems"],["Görüntü işleme","Image processing"],["Makine öğrenimi","Machine learning"],["Biraz hakkımda / 03","About me / 03"],["Merhaba, ben Armin.","Hi, I'm Armin."],["Abdullah Gül Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim. Gömülü sistemler ve yapay zekâya ilgi duyuyor; mobil uygulamalardan bilgisayar mimarisine uzanan projelerle öğrenmeye devam ediyorum.","I'm a Computer Engineering student at Abdullah Gül University. I'm interested in embedded systems and artificial intelligence, and continue learning through projects spanning mobile applications and computer architecture."],["Teknolojiler ve ilgi alanları","Technologies and interests"],["Bilgisayar mimarisi","Computer architecture"],["Yapay zekâ","Artificial intelligence"],["Bağlantıda kalalım / 04","Let's connect / 04"],["Bir sonraki fikir,","The next idea"],["bir merakla başlar","starts with curiosity"],["Projelerimin kaynak kodlarını incelemek ve yeni çalışmalarımı takip etmek için GitHub profilime göz atabilirsin.","Visit my GitHub profile to explore the source code of my projects and follow my latest work."],["GitHub’da buluşalım","Find me on GitHub"],["Başa dön ↑","Back to top ↑"]]);
-  const languageButtons = [...document.querySelectorAll('[data-language]')];
-  const nodes = [];
-  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-    acceptNode: node => node.parentElement.closest('script,style,select') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
-  });
-  while (walker.nextNode()) {
-    const node = walker.currentNode;
-    const original = node.nodeValue;
-    const key = original.trim();
-    if (translations.has(key)) nodes.push({node, original, english: original.replace(key, translations.get(key))});
-  }
-  const labels = [...document.querySelectorAll('[aria-label]')].map(element => ({
-    element, original: element.getAttribute('aria-label')
-  })).filter(item => translations.has(item.original));
-  const description = document.querySelector('meta[name="description"]');
-  const turkishDescription = description.content;
-  function setLanguage(language) {
-    const english = language === 'en';
-    document.documentElement.lang = english ? 'en' : 'tr';
-    document.title = english ? 'Armin Salman — Portfolio' : 'Armin Salman — Portfolyo';
-    description.content = english ? 'Armin Salman — embedded systems, artificial intelligence, mobile applications, and computer architecture. Projects and internship experience.' : turkishDescription;
-    nodes.forEach(item => { item.node.nodeValue = english ? item.english : item.original; });
-    labels.forEach(item => item.element.setAttribute('aria-label', english ? translations.get(item.original) : item.original));
-    languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === (english ? 'en' : 'tr'))));
-    try { localStorage.setItem('portfolio-language', english ? 'en' : 'tr'); } catch {}
-  }
-  languageButtons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.language)));
-  let initialLanguage = 'tr';
-  try { if (localStorage.getItem('portfolio-language') === 'en') initialLanguage = 'en'; } catch {}
-  setLanguage(initialLanguage);
-})();
-</script></body></html>
+</aside>
+<main id="main">
+<header>
+  <a href="#top" class="brand">Armin Salman</a>
+  <nav aria-label="Ana menü">
+    <a href="#projeler">Projeler</a>
+    <a href="#deneyim">Deneyim</a>
+    <a href="#hakkimda">Hakkımda</a>
+  </nav>
+  <div class="tools">
+    <button data-language="tr" aria-pressed="true" lang="tr">TR</button> / <button data-language="en" aria-pressed="false" lang="en">EN</button>
+    <a id="cv" target="_blank" rel="noopener" aria-label="Türkçe CV (yeni sekmede)" href="https://drive.google.com/file/d/17zj2lNLUbGMbZVl0cHoPIpWTE-shJogS/view?usp=sharing">CV ↗</a>
+  </div>
+</header>
+  <section id="projeler">
+    <h2>Seçili projeler</h2>
+    <details class="project">
+      <summary>
+        <span><strong>RISC-V Simulator</strong><span>Beş aşamalı işlemci simülatörü</span><small>Python · RISC-V</small></span>
+        <img src="pipeline.svg" alt="" width="480" height="196">
+      </summary>
+      <div class="copy">
+        <p>Beş aşamalı işlemci hattını döngü bazında simüle eden; hazard detection ve data forwarding içeren Python projesi.</p>
+        <p class="tech">Python · RISC-V</p>
+        <a href="https://github.com/ArminSalman/risc-v-simulation">Kaynak kodu ↗</a>
+      </div>
+    </details>
+    <details class="project">
+      <summary>
+        <span><strong>Dekas</strong><span>Restoran ve kafe yönetimi</span><small>Electron · React Native · Supabase</small></span>
+        <img src="dekas.svg" alt="" width="480" height="196">
+      </summary>
+      <div class="copy">
+        <p>Müşteriler masadaki QR kodu okutarak sipariş verir veya garson çağırır. Windows uygulaması siparişleri mutfağa iletir ve masalara garson atar. Garsonlar Android uygulamasında bildirim alır, siparişleri onaylar ve servisi takip eder.</p>
+        <p class="tech">Next.js · Electron · React Native · Supabase</p>
+        <a href="https://github.com/ArminSalman/dekas">Kaynak kodu ↗</a>
+      </div>
+    </details>
+    <details class="project">
+      <summary>
+        <span><strong>Predator</strong><span>İki eksenli yüz takip sistemi</span><small>OpenCV · Raspberry Pi · Arduino</small></span>
+        <img src="predator.webp" alt="" width="480" height="196">
+      </summary>
+      <div class="copy"><p>Üç kişilik ekibimizle Raspberry Pi 5 ve OpenCV kullanarak yüzleri takip eden bir sistem geliştirdik. Arduino iki servo motoru kontrol ediyor. Tek yüzle yaptığımız 100 denemede yüzü görüntünün merkezine alma başarısı %91, ortalama gecikme 87 ms oldu.</p><small>Temsili görsel</small></div>
+    </details>
+    <details class="more">
+      <summary><span>Tüm projeler</span></summary>
+      <details class="row">
+      <summary><small>04</small><strong>deMate</strong><span>Mobil uygulama</span></summary>
+      <div class="copy">
+        <p>Karar verme sürecine yardımcı olmak için geliştirilen bir mobil uygulama.</p>
+        <p class="tech">Flutter</p>
+        <a href="https://github.com/ArminSalman/deMate">Kaynak kodu ↗</a>
+      </div>
+    </details>
+<details class="row">
+      <summary><small>05</small><strong>Diversity Audit Lab</strong><span>Yapay zekâ</span></summary>
+      <div class="copy">
+        <p>Az adımlı difüzyon modellerinde görsel çeşitlilik kaybını ve değerlendirme metriklerinin bu kayba duyarlılığını araştıran capstone projesi. Yerel RTX 3070 Ti GPU’da altı deney ayarında 3.240 pilot görüntü üretildi ve deney planına göre doğrulandı. 300 istem ve 48.600 görüntülük ana deney planlandı; ana sonuçlar henüz tamamlanmadı.</p>
+        
+        <a href="https://github.com/ArminSalman/diversity-audit-lab/blob/main/round2/README.md">Round 2 sonuçları ↗</a>
+      </div>
+    </details>
+<details class="row">
+      <summary><small>06</small><strong>libook</strong><span>Mobil uygulama</span></summary>
+      <div class="copy">
+        <p>Flutter ile geliştirilen mobil uygulama projesi.</p>
+        <p class="tech">Flutter</p>
+        <a href="https://github.com/ArminSalman/libook">Kaynak kodu ↗</a>
+      </div>
+    </details>
+      <a class="repos" href="https://github.com/ArminSalman?tab=repositories">Tüm depolar ↗</a>
+    </details>
+  </section>
+  <section class="experience" id="deneyim" aria-labelledby="experience-title"><div class="section-head"><h2 id="experience-title">Deneyim</h2><a class="small-link" href="https://www.linkedin.com/in/armin-salman-753249251/">LinkedIn profilim ↗</a></div>
+    <article class="experience-item"><div class="experience-date">Haziran — Ağustos 2026<br><span>Ankara, Türkiye · Ofiste</span></div><div><div class="eyebrow">GİB Teknoloji</div><h3>Software Intern</h3><p>Yazılım geliştirme stajı.</p><div class="tags" aria-label="LinkedIn profilinde belirtilen yetenekler"><span>PHP</span><span>Kubernetes</span></div></div></article>
+    <article class="experience-item"><div class="experience-date">Haziran — Temmuz 2025<br><span>Ankara, Türkiye · Ofiste</span></div><div><div class="eyebrow">Büyütech</div><h3>Embedded Vision Software Intern</h3><p>Gömülü görüntü yazılımı alanında staj; görüntü işleme ve makine öğrenimi odaklı deneyim.</p><div class="tags"><span>Gömülü sistemler</span><span>Görüntü işleme</span><span>Makine öğrenimi</span></div></div></article>
+  </section>
+  <section id="hakkimda" class="about">
+    <h2>Hakkımda</h2>
+    <div><p>Merhaba, ben Armin.</p><p>Abdullah Gül Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim. Gömülü sistemler ve yapay zekâya ilgi duyuyor; mobil uygulamalardan bilgisayar mimarisine uzanan projelerle öğrenmeye devam ediyorum.</p>
+    <p class="tech">Flutter · Python · Git &amp; GitHub</p></div>
+  </section>
+  <section id="iletisim" class="about">
+    <h2>İletişim</h2>
+    <div><p>Projelerimin kaynak kodlarını incelemek ve yeni çalışmalarımı takip etmek için GitHub profilime göz atabilirsin.</p>
+    <div class="links"><a href="https://github.com/ArminSalman">GitHub ↗</a><a href="https://www.linkedin.com/in/armin-salman-753249251/">LinkedIn ↗</a></div></div>
+  </section>
 
+<footer>© 2026 Armin Salman <a href="#top">Başa dön ↑</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 196">
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#17304d" fill="none"/></pattern>
+<rect width="480" height="196" fill="#03142e"/><rect width="480" height="196" fill="url(#p)"/>
+<marker id="m" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="white"/></marker>
+<g stroke="white" stroke-width="1.5" fill="none">
+<g transform="translate(46 67)"><path marker-end="url(#m)" d="M-26 23H0"/><rect width="60" height="46" fill="#0a1a34"/><text stroke="none" x="30" y="30" fill="white" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="18">IF</text></g>
+<g transform="translate(132 67)"><path marker-end="url(#m)" d="M-26 23H0"/><rect width="60" height="46" fill="#0a1a34"/><text stroke="none" x="30" y="30" fill="white" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="18">ID</text></g>
+<g transform="translate(218 67)"><path marker-end="url(#m)" d="M-26 23H0"/><rect width="60" height="46" fill="#0a1a34"/><text stroke="none" x="30" y="30" fill="white" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="18">EX</text></g>
+<g transform="translate(304 67)"><path marker-end="url(#m)" d="M-26 23H0"/><rect width="60" height="46" fill="#0a1a34"/><text stroke="none" x="30" y="30" fill="white" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="18">MEM</text></g>
+<g transform="translate(390 67)"><path marker-end="url(#m)" d="M-26 23H0"/><rect width="60" height="46" fill="#0a1a34"/><text stroke="none" x="30" y="30" fill="white" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="18">WB</text></g>
+<path d="M450 90H475M420 113V148H162V113M334 113V148H248V113" marker-end="url(#m)"/></g></svg>

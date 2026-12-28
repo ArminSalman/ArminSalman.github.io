@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 196" font-family="Arial" fill="#101731">
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#accbf7"/><stop offset="1" stop-color="#e4eeff"/></linearGradient>
+<rect width="480" height="196" fill="url(#bg)"/><rect x="22" y="14" width="436" height="206" rx="11" fill="#f9faff" stroke="white"/>
+<path d="M140 14V196M140 55H458" stroke="#dce2f0"/>
+<text x="37" y="40" font-weight="bold" font-size="14">◈  Dekas</text>
+<text x="155" y="44" font-size="15" font-weight="bold">Siparişler</text>
+<path d="M438 38l5 5" stroke="#17304d"/><circle cx="434" cy="34" r="5" stroke="#17304d" fill="none"/>
+<rect x="29" y="54" width="102" height="22" rx="4" fill="#cfdefb"/>
+<g font-size="9">
+<text x="38" y="68">◇　Panel</text>
+<text x="38" y="90">◇　Siparişler</text>
+<text x="38" y="112">◇　Masalar</text>
+<text x="38" y="134">◇　Menü</text>
+<text x="38" y="156">◇　Raporlar</text>
+<text x="38" y="178">◇　Ayarlar</text>
+<rect x="151" y="74" width="298" height="105" rx="6" fill="white" stroke="#dce2f0"/>
+<g transform="translate(0 90)"><path d="M151 10H449" stroke="#dce2f0"/><rect x="377" y="-11" width="65" height="16" rx="7" fill="white"/><text x="158">#</text><text x="205">Masa</text><text x="252">Ürünler</text><text x="383">Durum</text></g>
+<g transform="translate(0 116)"><path d="M151 10H449" stroke="#dce2f0"/><rect x="377" y="-11" width="65" height="16" rx="7" fill="#ffe5ae"/><text x="158">#1042</text><text x="205">3</text><text x="252">Latte, Cheesecake</text><text x="383">Hazırlanıyor</text></g>
+<g transform="translate(0 142)"><path d="M151 10H449" stroke="#dce2f0"/><rect x="377" y="-11" width="65" height="16" rx="7" fill="#b8efda"/><text x="158">#1041</text><text x="205">7</text><text x="252">Hamburger, Patates</text><text x="383">Hazır</text></g>
+<g transform="translate(0 168)"><path d="M151 10H449" stroke="#dce2f0"/><rect x="377" y="-11" width="65" height="16" rx="7" fill="#d7e1ef"/><text x="158">#1040</text><text x="205">5</text><text x="252">Türk Kahvesi</text><text x="383">Tamamlandı</text></g></g></svg>
