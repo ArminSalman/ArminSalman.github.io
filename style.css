@@ -1,39 +1,39 @@
 * {box-sizing:border-box}
 :root {--blue:#080ca8; --line:#a3a7b3; --muted:#54596b; scroll-padding-top:5em}
-body {margin:0; color:#070709; font:clamp(16px,1.55vw,30px)/1.4 Arial,sans-serif}
+body {margin:0; color:#070709; font:clamp(16px,1.15vw,18px)/1.4 Arial,sans-serif}
 .skip {position:fixed; top:-100px; z-index:3}
 .skip:focus {top:0; background:white}
 a,button,summary {cursor:pointer; text-decoration:none; color:inherit}
 a:hover,summary:hover strong,button:hover,[aria-pressed=true],[aria-current],.copy a,.more>summary,.repos,.links a,.small-link,footer a {color:var(--blue)}
 :focus-visible {outline:3px solid currentColor; outline-offset:3px}
 h1,h2,h3,p {margin:0}
-aside {position:fixed; inset:0 auto 0 0; width:33.333%; background:linear-gradient(120deg,#070aa9,#04099c); color:white; padding:5vh 2.65vw 7vh; display:flex; flex-direction:column; align-items:start; gap:min(7vh,5vw); overflow:auto; font-size:1.76vw}
-aside img {width:5.9vw; height:auto}
-h1 {font-size:6.6vw; line-height:.95; letter-spacing:-.045em; margin:.15em 0 .2em}
-.bio {font-size:2.22vw; line-height:1.22; letter-spacing:-.015em}
-.social {margin-top:auto; display:grid; gap:.65em; font-size:1.65vw}
+aside {position:fixed; inset:0 auto 0 0; width:30%; background:linear-gradient(120deg,#070aa9,#04099c); color:white; padding:5vh 3vw 7vh; display:flex; flex-direction:column; align-items:start; gap:min(7vh,5vw); overflow:auto; font-size:clamp(15px,1.24vw,20px)}
+aside img {width:clamp(48px,4vw,68px); height:auto}
+h1 {font-size:clamp(46px,4.85vw,80px); line-height:.95; letter-spacing:-.045em; margin:.15em 0 .2em}
+.bio {font-size:clamp(18px,1.58vw,25px); max-width:18em; line-height:1.22; letter-spacing:-.015em}
+.social {margin-top:auto; display:grid; gap:.65em; font-size:clamp(16px,1.18vw,19px)}
 .social a {display:flex; gap:.8em; align-items:center}
 .social svg {width:1.34em; height:1.34em}
 aside a:hover {color:white; text-decoration:underline}
-main {margin-left:33.333%; padding:0 2.2vw}
+main {margin-left:30%; padding:0 max(4vw, 35vw - 480px)}
 header,nav,.tools,footer,.section-head,.links {display:flex; align-items:center; justify-content:space-between}
-header {position:sticky; top:0; z-index:1; background:white; padding:1.6vw 0; font-size:1.55vw; letter-spacing:-.025em}
+header {position:sticky; top:0; z-index:1; background:white; padding:clamp(16px,1.4vw,24px) 0; font-size:inherit; letter-spacing:-.025em}
 .brand,.tools,[aria-current] {font-weight:bold}
-nav {gap:3vw}
+nav {gap:min(3vw,48px)}
 [aria-current] {text-decoration:underline; text-underline-offset:.35em}
 .tools {gap:.25em}
 button {border:0; font:inherit; background:none; padding:0}
-#cv {border-left:1px solid var(--line); padding-left:2.4vw; margin-left:2.2vw}
-h2 {font-size:4.15vw; letter-spacing:-.035em; line-height:1.1}
-#projeler h2 {margin:3.5vw 0 1.6vw}
+#cv {border-left:1px solid var(--line); padding-left:min(2.4vw,36px); margin-left:min(2.2vw,34px)}
+h2 {font-size:clamp(34px,3vw,48px); letter-spacing:-.035em; line-height:1.1}
+#projeler h2 {margin:clamp(20px,2.2vw,36px) 0 .35em}
 summary {list-style:none; display:flex; align-items:center}
 summary::-webkit-details-marker {display:none}
 summary:after {content:"↗"; justify-self:end; font-size:1.6em; line-height:1}
 details[open]>summary:after {content:"↑"}
 .project,.row {border-bottom:1px solid var(--line)}
-.project summary {display:grid; grid-template-columns:44% 50% 6%; padding:1.32vw 0; font-size:1.55vw; letter-spacing:-.015em}
-.project strong {display:block; font-size:2.7vw; letter-spacing:-.04em; font-weight:800; margin-bottom:.06em}
-.project small {display:block; margin-top:.5em; color:var(--muted); font-size:1.45vw}
+.project summary {display:grid; grid-template-columns:50% 44% 6%; padding:clamp(14px,1.1vw,20px) 0; font-size:inherit; letter-spacing:-.015em}
+.project strong {display:block; font-size:clamp(22px,1.95vw,31px); letter-spacing:-.04em; font-weight:800; margin-bottom:.06em}
+.project small {display:block; margin-top:.5em; color:var(--muted); font-size:clamp(14px,1vw,16px)}
 .project img {display:block; width:100%; height:auto; aspect-ratio:2.45; object-fit:cover}
 .more>summary {font-size:1.13em; color:var(--blue); font-weight:bold; gap:.3em; padding:.7em 0}
 .more>summary:after,.row summary:after {font-size:1.1em}
@@ -54,25 +54,25 @@ footer {padding:2em 0}
   aside {gap:5vh; padding-block:4vh}
 }
 @media(max-width:900px){
-  aside {position:static; width:auto; padding:28px 5%; gap:24px; font-size:17px}
-  aside img {width:55px}
-  h1 {font-size:clamp(40px,11vw,72px); margin-top:0}
+  aside {position:static; width:auto; padding:22px 5%; gap:18px; font-size:16px}
+  aside img {width:46px}
+  h1 {font-size:clamp(34px,9vw,52px); margin-top:0}
   h1 br {display:none}
-  .bio {font-size:21px; max-width:32em}
+  .bio {font-size:18px; max-width:32em}
   .social {display:flex; flex-wrap:wrap; font-size:16px; gap:1em}
   .social a {gap:.3em}
   main {margin:0; padding:0 5%}
   header {font-size:16px; padding:18px 0; flex-wrap:wrap; gap:12px}
   .brand {display:none}
-  h2 {font-size:clamp(32px,6vw,46px)}
+  h2 {font-size:clamp(28px,5vw,36px)}
   #projeler h2 {margin:1em 0 .35em}
-  .project summary {font-size:16px; padding:1.2em 0}
-  .project strong {font-size:24px}
+  .project summary {font-size:16px; padding:1em 0}
+  .project strong {font-size:22px}
   .project small {font-size:14px}
 }
 @media(max-width:680px){
   header {font-size:clamp(13px,3.55vw,16px)}
-  .project summary {grid-template-columns:1fr auto; gap:1em}
+  .project summary {grid-template-columns:1fr auto; gap:.75em}
   .project img {grid-area:2/1/3/3}
   .project summary:after {grid-area:1/2}
   .row summary {flex-wrap:wrap; gap:.5em}
