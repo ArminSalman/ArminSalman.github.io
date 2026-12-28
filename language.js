@@ -7,7 +7,6 @@
     ["Armin Salman ana sayfa","Armin Salman home"],
     ["Projeler","Projects"],
     ["Deneyim","Experience"],
-    ["Hakkımda","About"],
     ["Seçili projeler","Selected projects"],
     ["Tüm depolar ↗","All repositories ↗"],
     ["Beş aşamalı işlemci hattını döngü bazında simüle eden; hazard detection ve data forwarding içeren Python projesi.","A cycle-accurate five-stage processor pipeline simulator in Python, featuring hazard detection and data forwarding."],
@@ -27,8 +26,6 @@
     ["Gömülü sistemler","Embedded systems"],
     ["Görüntü işleme","Image processing"],
     ["Makine öğrenimi","Machine learning"],
-    ["Merhaba, ben Armin.","Hi, I'm Armin."],
-    ["Abdullah Gül Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim. Gömülü sistemler ve yapay zekâya ilgi duyuyor; mobil uygulamalardan bilgisayar mimarisine uzanan projelerle öğrenmeye devam ediyorum.","I'm a Computer Engineering student at Abdullah Gül University. I'm interested in embedded systems and artificial intelligence, and continue learning through projects spanning mobile applications and computer architecture."],
     ["Yapay zekâ","Artificial intelligence"],
     ["Projelerimin kaynak kodlarını incelemek ve yeni çalışmalarımı takip etmek için GitHub profilime göz atabilirsin.","Visit my GitHub profile to explore the source code of my projects and follow my latest work."],
     ["Başa dön ↑","Back to top ↑"],
@@ -81,7 +78,8 @@
 
   const links = [...document.querySelectorAll('nav a')];
   function activeSection() {
-    const active = links.filter(a => document.querySelector(a.hash).getBoundingClientRect().top <= innerHeight * .4).pop() || links[0];
+    const atEnd = scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    const active = atEnd ? links.at(-1) : links.filter(a => document.querySelector(a.hash).getBoundingClientRect().top <= innerHeight * .4).pop() || links[0];
     links.forEach(a => a === active ? a.setAttribute('aria-current','location') : a.removeAttribute('aria-current'));
   }
   addEventListener('scroll', activeSection, {passive:true});
